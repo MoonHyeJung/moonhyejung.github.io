@@ -8,7 +8,7 @@ img: how-to-start.jpg # Add image post (optional)
 tags: [Projects, Experiences] # add tag
 ---
 
-I have been working in IT-related companies in Data Analysis, Database Marketing, Business Intelligence, OLAP, and Data WareHousing since 1995.
+More than 50 projects since 1995, one constant: turning an organization's data into decisions. I have built data warehouse, OLAP, and CRM systems for home shopping, telecom, and financial companies; led big data strategy and analysis for public agencies such as Korea Asset Management Corporation and the National Information Society Agency; designed policy and audit standards for the Korean lottery industry; and contributed to the National Informatization White Paper. Most recently, I advised KAMCO on an AI-based classification system for state-owned land.
 
 ### Projects(Role, Project Name, Customer)
 * 2026.07 ~ 2026.10\. Advisor, Research on Re-establishing the Classification System of State-owned General Property, KAMCO Research Institute, Korea Asset Management Corporation.
