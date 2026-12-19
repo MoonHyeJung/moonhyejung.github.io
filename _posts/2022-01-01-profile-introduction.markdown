@@ -16,7 +16,7 @@ I hold three Ph.D. degrees, but curiosity has always led the way:
 from skydiving and scuba diving to the Himalayas and the Arctic.
 
 ### Contact Information
-* Name: HyeJung Moon(文惠楨)
+* Name: Hye-Jung Moon(文惠楨)
 * email: hyejung.moon@gmail.com 
 * Birth: 12. August. 1972
 * Phone: 82-(0)505-333-0422
