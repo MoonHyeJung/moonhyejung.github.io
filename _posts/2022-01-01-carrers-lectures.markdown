@@ -15,6 +15,13 @@ teaching Hadoop, R, Python, and SQL to public agencies, companies, and universit
 from Korea Asset Management Corporation to SeJong University.
 Thirty years later, I still teach what I build.
 
+### Books
+* 2025\. [Climate Crisis and AI Land Cover](https://product.kyobobook.co.kr/detail/S000216841715) (ISBN: 9791143002426)
+* 2025\. [Artificial Intelligence and PropTech](https://product.kyobobook.co.kr/detail/S000216232995) (ISBN: 9791173079276)
+* 2015\. World Lottery (ISBN: 978-89-965258-4-4)
+* 2015\. Korea Lottery (ISBN: 978-89-965258-3-7)
+* 2010\. Criteria to Winner: Security and Risk Management for Printed Lottery (ISBN: 978-0-557-49682-2)
+
 ### Careers(Title, Company)
 * 2026.07 ~ present\. CEO, [DeepAI Earth Inc.](https://www.deepaiearth.com/).
 * 2022.01 ~ present\. Member of Advisory Committee, [Kangwon Land](https://kangwonland.high1.com/).
