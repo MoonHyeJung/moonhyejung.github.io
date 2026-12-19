@@ -15,17 +15,20 @@ I am always enjoying life, learning something and adventure of new world and tec
 * Name: HyeJung Moon(文惠楨)
 * email: hyejung.moon@gmail.com 
 * Birth: 12. August. 1972
-* Fax: 82-(0)505-911-2054
+* Phone: 82-(0)505-333-0422
+* Fax: 82-(0)505-338-0422
 
 ### Position
-* Doctoral Student, Graduate School of Public Policy and IT, [Seoul National University of Science & Technology](https://www.seoultech.ac.kr/).
+* CEO, [DeepIAS Inc.](https://www.deepaiearth.com/).
+* Editorial Board Member, [Korea Consulting Society](https://www.kocos.biz/).
+* Expert Advisor, [KangWon Land Casino](https://www.high1.com/casino/index.do).
 * Member of Advisory Committee, [KangWon Land](https://kangwonland.high1.com/)
 * Women in Services Computing Committee, [IEEE Technical Community on Services Computing](http://tab.computer.org/tcsvc/).
 * Auditor, [Code Club Korea Committee](https://ko-kr.facebook.com/codeclubkorea/).
-* President, [Institute of Lottery Policy](http://www.lotterypolicy.com).
 * Chairman, [Cooperative Lottery Institute](http://www.lotterypolicy.com).
 
 ### Education
+* 2026.02. Ph.D in Industrial and Information Systems Engineering, Seoul National University of Science and Technology.
 * 2020.02. Ph.D in Philosophy, DongBang Culture University.
 * 2013.02. Ph.D in Public Policy, Seoul National University of Science and Technology.
 * 1998.02. Master in Computer Science, Seoul National University of Science and Technology.
