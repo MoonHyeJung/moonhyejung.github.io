@@ -37,7 +37,12 @@ I have conducted a lot of papers and researches including project experience in 
 - <div style='text-align: justify; text-indent: -3em; margin-left: 3em;'>2012. Risk-based policy at big data era: Case study of privacy invasion. Informatization Policy, 19(4): 63-82.</div>
 - <div style='text-align: justify; text-indent: -3em; margin-left: 3em;'>2012. Study on Agenda Setting of Korean Lottery. Korean Society and Public Administration, 23(1): 287-316.</div>
 
-### Proceeing Papers
+### Patents
+- <div style='text-align: justify; text-indent: -3em; margin-left: 3em;'>2026. Class Classification System and Method Based on Multi-Channel Statistical Distribution. Korean Patent Application No. 10-2026-0250890, filed Dec. 4, 2026. Inventors: Won-Dae Kim, Sung-Kyung Kim, Young-Chae Han, Hye-Jung Moon.</div>
+- <div style='text-align: justify; text-indent: -3em; margin-left: 3em;'>2026. Classification System and Method using Hyperparameter Optimization. Korean Patent Application No. 10-2026-0140573, filed Jul. 29, 2026. Inventors: Hye-Jung Moon, Won-Dae Kim, Sung-Kyung Kim.</div>
+
+### Proceedings Papers
+- <div style='text-align: justify; text-indent: -3em; margin-left: 3em;'>2026.12. Analysis of Organizational Collaboration Structure and Productivity through Multi-layer Network Analysis based on Multimodal Work Data. Ye-Jun Han (Woosu Inc.) and Hye-Jung Moon (DeepIAS R&D Team). Korean Institute of Industrial Engineers (KIIE) Fall Conference.</div>
 - <div style='text-align: justify; text-indent: -3em; margin-left: 3em;'>2023. Risk Analysis of Public Auction based on Semantic Network Analysis on Appraisal Report. The Korea Consulting Society. 2023.11 Autumn Conference</div>
 - <div style='text-align: justify; text-indent: -3em; margin-left: 3em;'>2023. Winning Prices Analysis for Public Procurement Bids in the fields of Electricity, Communications, and Firefighting. The Korea Consulting Society. 2023.11 Autumn Conference</div>
 - <div style='text-align: justify; text-indent: -3em; margin-left: 3em;'>2023. Design of public and auction risk analysis service based on text mining of real estate appraisal reports. The Korean Research Association for the Business Education. 2023.06 Summer Conference</div>
