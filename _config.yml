@@ -1,4 +1,4 @@
-title: Welcome to Moon Hye-Jung's Home.
+title: Welcome to Hye-Jung Moon's Home.
 description: >
   Moon Hye-Jung, data scientist and founder of deep AI earth.
   AI for land cover, PropTech, and disaster safety.
@@ -8,7 +8,7 @@ url: "https://moonhyejung.github.io" # the base hostname & protocol for your sit
 site-twitter: #if your site has a twitter account, enter it here
 
 # Author Settings
-author: Moon Hye-Jung # add your name
+author: Hye-Jung Moon # add your name
 author-img: moon.jpg # add your photo
 about-author: "I've seen the Earth from the sky, the sea,<br>the Himalayas, and the Arctic.<br>Now I read it with data and AI<br>for land, PropTech, and disaster safety.<br>Curiosity is my compass."
 contact-email: hyejung.moon@gmail.com
