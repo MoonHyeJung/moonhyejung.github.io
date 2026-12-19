@@ -1,8 +1,8 @@
 ---
 layout: post
 title: Careers and Lectures
-updated: 2023-11-01 11:00:00 +0300 #표시날짜
-date: 2023-11-01 11:00:00 +0300 #정렬순서
+updated: 2026-12-20 11:00:00 +0300 #표시날짜
+date: 2026-12-20 11:00:00 +0300 #정렬순서
 description: You’ll find this post in your `_posts` directory. Go ahead and edit it and re-build the site to see your changes. # Add post description (optional)
 img: software.jpg # Add image post (optional)
 tags: [Careers, Lectures] # add tag
