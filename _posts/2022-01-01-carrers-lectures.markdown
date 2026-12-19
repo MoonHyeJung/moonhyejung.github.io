@@ -8,10 +8,12 @@ img: software.jpg # Add image post (optional)
 tags: [Careers, Lectures] # add tag
 ---
 
-I began my career lecturing companies on simulation, virtual reality, and web services.
-Since 2000, I have taught data analysis to companies, public institutions, and universities.
-Today, my lectures focus on applying AI to real-world problems: PropTech and land valuation,
-land-cover analysis with satellite imagery, and disaster safety.
+I started in 1995 on factory floors, building automation and simulation systems,
+then spent a decade designing data warehouses, OLAP, and CRM for industry.
+Since then I have moved between industry, policy, and the classroom:
+teaching Hadoop, R, Python, and SQL to public agencies, companies, and universities,
+from Korea Asset Management Corporation to SeJong University.
+Thirty years later, I still teach what I build.
 
 ### Careers(Title, Company)
 * 2026.07 ~ present\. CEO, [DeepAI Earth Inc.](https://www.deepaiearth.com/).
