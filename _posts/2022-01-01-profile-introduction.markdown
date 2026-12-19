@@ -9,7 +9,7 @@ fig-caption: # Add figcaption (optional)
 tags: [Profile, Introduction, Education, License, Skill, Technology]
 ---
 
-I am always enjoying life, learning something and adventure of new world and technology.
+I enjoy life, never stop learning, and love exploring new worlds and new technologies.
 
 ### Contact Information
 * Name: HyeJung Moon(文惠楨)
