@@ -9,7 +9,11 @@ fig-caption: # Add figcaption (optional)
 tags: [Profile, Introduction, Education, License, Skill, Technology]
 ---
 
-I enjoy life, never stop learning, and love exploring new worlds and new technologies.
+I am a data scientist.
+For 30 years, I have worked across data warehousing, big data, and public policy,
+and today I build AI for land valuation (PropTech), land-cover segmentation, and disaster safety.
+I hold three Ph.D. degrees, but curiosity has always led the way:
+from skydiving and scuba diving to the Himalayas and the Arctic.
 
 ### Contact Information
 * Name: HyeJung Moon(文惠楨)
