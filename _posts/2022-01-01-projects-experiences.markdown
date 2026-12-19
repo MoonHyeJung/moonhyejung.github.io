@@ -1,8 +1,8 @@
 ---
 layout: post
 title: Projects and Experiences
-updated: 2026-12-19 11:00:00 +0300 #표시날짜
-date: 2026-12-19 11:00:00 +0300 #정렬순서
+updated: 2026-12-19 10:00:00 +0300 #표시날짜
+date: 2026-12-19 10:00:00 +0300 #정렬순서
 description: More than 50 data, big data, and AI projects for companies and public agencies since 1995. # Add post description (optional)
 img: projects_rotate.gif # Add image post (optional)
 tags: [Projects, Experiences] # add tag
