@@ -11,7 +11,9 @@ tags: [Projects, Experiences] # add tag
 More than 50 projects since 1995, one constant: turning an organization's data into decisions. I have built data warehouse, OLAP, and CRM systems for home shopping, telecom, and financial companies; led big data strategy and analysis for public agencies such as Korea Asset Management Corporation and the National Information Society Agency; designed policy and audit standards for the Korean lottery industry; and contributed to the National Informatization White Paper. Most recently, I advised KAMCO on an AI-based classification system for state-owned land.
 
 ### Projects(Role, Project Name, Customer)
+* 2026\. Developer, [Landslide Risk-Path Prediction & Simulation Service](http://safemap.deepaiearth.com/) (Excellence Award, Minister of the Interior and Safety Award), Self-developed.
 * 2026.07 ~ 2026.10\. Advisor, AI-based Re-establishment of the Classification System for State-owned General Property, KAMCO Research Institute, Korea Asset Management Corporation.
+* 2026\. Developer, [Land Cover Segmentation Service](http://map.deepaiearth.com/) (training-free AI land-cover mapping), Self-developed.
 * 2023.11\. Consultant, Data analysis education (R, Python, SQL and PM), Korea Asset Management Corporation.
 * 2023.09\. Judge, 2023 Public Data Analysis⬝Utilization Contest, Ministry of the Interior and Safety of Korea.
 * 2022.10 ~ 2023.02\. Consultant, Data analysis curriculum development and training video recording, Korea Asset Management Corporation.
