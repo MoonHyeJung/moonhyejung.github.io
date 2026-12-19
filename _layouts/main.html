@@ -16,10 +16,8 @@ layout: default
     <section class="contact">
       <h3 class="contact-title">Contact me</h3>
       <p style="margin:6px 0 0;line-height:1.9">
-        <i class="fa fa-envelope-o" aria-hidden="true"></i>
-        <a href="mailto:{{ site.contact-email }}">{{ site.contact-email }}</a><br>
-        <i class="fa fa-phone" aria-hidden="true"></i>
-        <a href="tel:{{ site.contact-phone | remove: '(0)' | remove: '-' }}">{{ site.contact-phone }}</a>
+        {{ site.contact-email }}<br>
+        {{ site.contact-phone }}
       </p>
     </section> <!-- End Section Contact -->
     <div class="copyright">
