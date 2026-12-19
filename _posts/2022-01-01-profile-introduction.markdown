@@ -19,8 +19,8 @@ from skydiving and scuba diving to the Himalayas and the Arctic.
 * Name: Hye-Jung Moon(文惠楨)
 * email: hyejung.moon@gmail.com 
 * Birth: 12. August. 1972
-* Phone: 82-(0)505-333-0422
-* Fax: 82-(0)505-338-0422
+* Phone: +82-(0)505-333-0422
+* Fax: +82-(0)505-338-0422
 
 ### Position
 * CEO, [DeepAI Earth Inc.](https://www.deepaiearth.com/).
