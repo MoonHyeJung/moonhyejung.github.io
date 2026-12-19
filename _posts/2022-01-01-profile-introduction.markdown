@@ -34,6 +34,11 @@ I am always enjoying life, learning something and adventure of new world and tec
 * 1998.02. Master in Computer Science, Seoul National University of Science and Technology.
 * 1995.02. Bachelor in Computer Science, Seoul National University of Science and Technology.
 
+### Awards and Honors
+- <div style='text-align: justify; text-indent: -3em; margin-left: 3em;'>2026.07. Grand Prize (Minister of the Interior and Safety Award), AI-based Disaster Safety Startup Competition, Ministry of the Interior and Safety.</div>
+- <div style='text-align: justify; text-indent: -3em; margin-left: 3em;'>2026.02. Outstanding Doctoral Dissertation Award (Ph.D in Industrial and Information Systems Engineering), Seoul National University of Science and Technology.</div>
+- <div style='text-align: justify; text-indent: -3em; margin-left: 3em;'>2013.02. Outstanding Doctoral Dissertation Award (Ph.D in Public Policy), Seoul National University of Science and Technology.</div>
+
 ### License
 * 2012.06. Global Real Estate Agency by Seoul, Korea.
 * 2009.11. ISO27001 Auditor by International Standard Organization 2007.06: PMP by PMI, USA .
