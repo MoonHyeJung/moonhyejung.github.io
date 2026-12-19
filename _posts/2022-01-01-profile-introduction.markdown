@@ -47,6 +47,8 @@ I am always enjoying life, learning something and adventure of new world and tec
 * 1994.10. Professional Engineer of Information Processing Engineer by Human Resources Development Service of Korea.
 
 ### Skill and Technology
+* Artificial Intelligence: Machine Learning(Excellent), Deep Learning(Excellent).
+* Application Domain: PropTech(Excellent), Land Cover Classification(Good), Disaster & Safety Management(Good).
 * DataBase: Oracle(Excellent), MySQL(Excellent), MongoDB(Good), MSSQL(Good), TeraDB(Good), Sybase(Good).
 * Operating System: Window(Excellent), Solaris(Good), Linux(Good: CentOS, Ubuntu).
 * Programming Language: Delphi(Excellent), PowerBuilder(Excellent), Python(Good), JAVA(Good), ASP(Good), JSP(Good), PHP(Good), C#(Good).
