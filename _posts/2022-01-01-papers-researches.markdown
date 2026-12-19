@@ -24,6 +24,10 @@ I have conducted a lot of papers and researches including project experience in 
 - <div style='text-align: justify; text-indent: -3em; margin-left: 3em;'>2010. “Criteria to Winner: Security and Risk Management for Printed Lottery” (ISBN: 978-0-557-49682-2)</div>
 
 ### Study Papers
+- <div style='text-align: justify; text-indent: -3em; margin-left: 3em;'>2026. <a href="https://doi.org/10.3390/rs18020205">Training-Free Lightweight Transfer Learning for Land Cover Segmentation Using Multispectral Calibration</a>. Remote Sensing, 18(2): 205.</div>
+- <div style='text-align: justify; text-indent: -3em; margin-left: 3em;'>2025. Prediction of Public Auction Winning Bid Prices Based on Text Mining of Land Appraisal Reports. Journal of Real Estate Analysis, 11(1): 109-133.</div>
+- <div style='text-align: justify; text-indent: -3em; margin-left: 3em;'>2025. Dynamic Analysis and Prospects of Real Estate Research Trends Using Bibliometric Analysis. Journal of Consulting and Convergence Research, 5(4): 1-13.</div>
+- <div style='text-align: justify; text-indent: -3em; margin-left: 3em;'>2024. Machine Learning-Based Prediction of Winning Bid Prices for Forest Land Public Auctions in Korea. Journal of Intelligence and Information Systems, 30(2): 177-194.</div>
 - <div style='text-align: justify; text-indent: -3em; margin-left: 3em;'>2019. Lottery Game from the viewpoint of Cultural Policy and Oriental Philosophy, East Asian Culture and Thought, 7: 293-327.</div>
 - <div style='text-align: justify; text-indent: -3em; margin-left: 3em;'>2018. Study on Confucian Politics about the Annals of the Choson Dynasty through Big Data Analysis. Journal of The Korea Contents Association, 18(7): 253-261.</div>
 - <div style='text-align: justify; text-indent: -3em; margin-left: 3em;'>2018. A Study on Public Policy through Semantic Network Analysis of Public Data related News in Korea. Journal of Broadcasting Engineering, 23(4): 536-548.</div>
