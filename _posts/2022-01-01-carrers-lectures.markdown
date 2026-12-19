@@ -8,7 +8,10 @@ img: software.jpg # Add image post (optional)
 tags: [Careers, Lectures] # add tag
 ---
 
-I have lectured on new technologies related to simulation, virtual reality, and web services for companies. Since 2000, I have given various lectures on data analysis for companies and universities.
+I began my career lecturing companies on simulation, virtual reality, and web services.
+Since 2000, I have taught data analysis to companies, public institutions, and universities.
+Today, my lectures focus on applying AI to real-world problems: PropTech and land valuation,
+land-cover analysis with satellite imagery, and disaster safety.
 
 ### Careers(Title, Company)
 * 2026.07 ~ present\. CEO, [DeepAI Earth Inc.](https://www.deepaiearth.com/).
