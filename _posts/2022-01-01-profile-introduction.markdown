@@ -19,7 +19,7 @@ I am always enjoying life, learning something and adventure of new world and tec
 * Fax: 82-(0)505-338-0422
 
 ### Position
-* CEO, [DeepIAS Inc.](https://www.deepaiearth.com/).
+* CEO, [DeepAI Earth Inc.](https://www.deepaiearth.com/).
 * Editorial Board Member, [Korea Consulting Society](https://www.kocos.biz/).
 * Expert Advisor, [KangWon Land Casino](https://www.high1.com/casino/index.do).
 * Member of Advisory Committee, [KangWon Land](https://kangwonland.high1.com/)
