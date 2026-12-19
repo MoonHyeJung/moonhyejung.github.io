@@ -16,8 +16,11 @@ layout: default
     <section class="contact">
       <h3 class="contact-title">Contact me</h3>
       <p style="margin:6px 0 0;line-height:1.9">
+        {{ site.contact-email2 }}<br>
         {{ site.contact-email }}<br>
-        {{ site.contact-phone }}
+        Tel {{ site.contact-phone }}<br>
+        Fax {{ site.contact-fax }}<br>
+        ORCID <a href="https://orcid.org/{{ site.contact-orcid }}" target="_blank" rel="noopener">{{ site.contact-orcid }}</a>
       </p>
     </section> <!-- End Section Contact -->
     <div class="copyright">
