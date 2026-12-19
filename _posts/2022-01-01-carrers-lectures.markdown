@@ -11,6 +11,7 @@ tags: [Careers, Lectures] # add tag
 I have lectured on new technologies related to simulation, virtual reality, and web services for companies. Since 2000, I have given various lectures on data analysis for companies and universities.
 
 ### Careers(Title, Company)
+* 2026.07 ~ present\. CEO, [DeepAI Earth Inc.](https://www.deepaiearth.com/).
 * 2022.01 ~ present\. Member of Advisory Committee, [Kangwon Land](https://kangwonland.high1.com/).
 * 2022.02 ~ present\. Women in Services Computing Committee, [IEEE Technical Community on Services Computing](http://tab.computer.org/tcsvc/).
 * 2020.01 ~ 2021.12\. Member of Advisory Committee, [KangwonLand Addiction Care Center](https://kangwonland.high1.com/klacc/index.do).
@@ -23,7 +24,7 @@ I have lectured on new technologies related to simulation, virtual reality, and 
 * 2015.03 ~ 2015.12\. Adjunct Professor, Department of Public Policy, [Seoul National University of Science and Technology](https://www.seoultech.ac.kr/).
 * 2013.03 ~ 2013.12\. Researcher, Institute of IT Policy, SeoulTech
 * 2010.01 ~ 2010.06\. Adjunct Professor, Department of Computer Science, [Seoul National University of Science and Technology](https://www.seoultech.ac.kr/).
-* 2009.08 ~ present\. President, [Institute of Lottery Policy](http://www.lotterypolicy.com/).
+* 2009.08 ~ 2026.07\. President, [Institute of Lottery Policy](http://www.lotterypolicy.com/).
 * 2006.04 ~ 2009.03\. IT Advisor, Korea Lottery Association.
 * 2003.01 ~ 2005.05\. DW/OLAP/CRM, KCC Solutions.
 * 2001.06 ~ 2002.12\. OLAP/DW, [KCC Information & Telecommunication](https://main.kcc.co.kr/).
