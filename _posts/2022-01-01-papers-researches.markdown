@@ -8,7 +8,7 @@ img: research_rotate.webp # Add image post (optional)
 tags: [paper, study, research, thesis] # add tag
 ---
 
-I have conducted a lot of papers and researches including project experience in the data area since 1998.
+My research follows one question at a time, wherever the data leads. It began with big data policy and data sovereignty, moved through lottery and gambling policy and semantic network analysis of news and research, and now focuses on AI for land: auction price prediction, land-cover segmentation, and land valuation. Along the way: 3 doctoral dissertations, 5 books, 12 journal papers including an SCIE article, 2 patent applications, and more than 40 conference papers in Korea, the US, and China.
 
 ### Thesis for a degree
 - <div style='text-align: justify; text-indent: -3em; margin-left: 3em;'>2026. <a href="http://www.dcollection.net/handler/snut/200000963665">Integrated Land Value Assessment using AI-based PropTech</a>. Advisor: Prof. Nam-Wook Cho. Major in Industrial Information Systems, Graduate School of Public Policy and IT, Seoul National University of Science and Technology. Thesis for a PhD in Industrial Information Systems.</div>
