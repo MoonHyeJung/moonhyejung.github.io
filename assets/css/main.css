@@ -1002,7 +1002,7 @@ table tfoot td {
 
 .content-box {
   padding: 20px;
-  padding-left: 420px;
+  padding-left: 370px;
   display: -webkit-box;
   display: -webkit-flex;
   display: -ms-flexbox;
@@ -1417,7 +1417,7 @@ a.newer-posts:hover {
   }
   .about {
     text-align: center;
-    max-width: 480px;
+    max-width: 350px;
     margin: 10px auto auto;
   }
   .about img {
